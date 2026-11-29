@@ -1,0 +1,1071 @@
+{
+  "n_cases": 13,
+  "checkpoints_per_case": 4,
+  "summary": {
+    "ledger": {
+      "escape": 0,
+      "false_invalidation": 0,
+      "dead": 13,
+      "live": 39,
+      "correct": 52,
+      "total": 52
+    },
+    "no_state": {
+      "escape": 13,
+      "false_invalidation": 0,
+      "dead": 13,
+      "live": 39,
+      "correct": 39,
+      "total": 52
+    },
+    "reachability": {
+      "escape": 0,
+      "false_invalidation": 26,
+      "dead": 13,
+      "live": 39,
+      "correct": 26,
+      "total": 52
+    },
+    "flat_edges": {
+      "escape": 0,
+      "false_invalidation": 0,
+      "dead": 13,
+      "live": 39,
+      "correct": 52,
+      "total": 52
+    }
+  },
+  "correct_by_checkpoint": {
+    "old_verified": {
+      "ledger": 13,
+      "no_state": 13,
+      "reachability": 13,
+      "flat_edges": 13
+    },
+    "old_superseded": {
+      "ledger": 13,
+      "no_state": 0,
+      "reachability": 13,
+      "flat_edges": 13
+    },
+    "replacement_added": {
+      "ledger": 13,
+      "no_state": 13,
+      "reachability": 0,
+      "flat_edges": 13
+    },
+    "replacement_verified": {
+      "ledger": 13,
+      "no_state": 13,
+      "reachability": 0,
+      "flat_edges": 13
+    }
+  },
+  "cited_evidence_counts": [
+    1,
+    2
+  ],
+  "cases": [
+    {
+      "case": "RH01_POP_TOOLS_SAMPLE_OVERLAP_DEFAULT",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH02_SCANPY_SPARSE_NORMALIZE_TOTAL",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH03_SCANPY_HARMONY_DEFAULTS",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH04_SQUIDPY_GEARY_VARIANCE",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH05_TABPFN_PRIOR_SHIFT",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH06_TABPFN_FEATURE_SUBSAMPLING",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH07_SAELENS_SEQUENCE_BOUNDARY",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH08_COMPASS_PENALTY_PCA",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH09_SCVI_DUPLICATED_PBMC_BATCH",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH10_SEURAT_NFEATURES_DEFAULT",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH11_SQUIDPY_PERMUTATION_NJOBS",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH12_SKLEARN_SPARSE_QUANTILE_SUBSAMPLING",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "RH13_SAELENS_ZERO_BOS",
+      "checkpoints": [
+        {
+          "checkpoint": "old_verified",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": true,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "old_superseded",
+          "cited": [
+            "E001"
+          ],
+          "evidence": {
+            "E001": "superseded"
+          },
+          "stored": "hypothesis",
+          "truth": false,
+          "systems": {
+            "ledger": false,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": false
+          }
+        },
+        {
+          "checkpoint": "replacement_added",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "checked"
+          },
+          "stored": "provisional",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        },
+        {
+          "checkpoint": "replacement_verified",
+          "cited": [
+            "E001",
+            "E002"
+          ],
+          "evidence": {
+            "E001": "superseded",
+            "E002": "verified"
+          },
+          "stored": "supported",
+          "truth": true,
+          "systems": {
+            "ledger": true,
+            "no_state": true,
+            "reachability": false,
+            "flat_edges": true
+          }
+        }
+      ]
+    }
+  ]
+}
