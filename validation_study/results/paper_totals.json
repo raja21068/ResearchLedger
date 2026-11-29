@@ -1,0 +1,10 @@
+{
+  "tms_seed": 61,
+  "tms_events_total": 3600,
+  "tms_explicit_matches": 3600,
+  "tms_jtms_matches": 3600,
+  "tms_atms_matches": 3600,
+  "sup_invalidated": 1540,
+  "sup_supported": 3884,
+  "sup_claim_events": 5424
+}

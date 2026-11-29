@@ -1,0 +1,399 @@
+{
+  "n_files": 11,
+  "summary": {
+    "transaction": {
+      "trials": 11,
+      "unchanged_after_failure": 11,
+      "partial_writes": 0,
+      "inconsistent_after_failure": 0,
+      "max_files_changed": 0,
+      "status_drift_findings_total": 0,
+      "retry_committed": 11
+    },
+    "ablated": {
+      "trials": 11,
+      "unchanged_after_failure": 1,
+      "partial_writes": 10,
+      "inconsistent_after_failure": 10,
+      "max_files_changed": 10,
+      "status_drift_findings_total": 55,
+      "retry_committed": 11
+    }
+  },
+  "trials": [
+    {
+      "arm": "transaction",
+      "fail_at": 1,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "transaction",
+      "fail_at": 2,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "transaction",
+      "fail_at": 3,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "transaction",
+      "fail_at": 4,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "transaction",
+      "fail_at": 5,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "transaction",
+      "fail_at": 6,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "transaction",
+      "fail_at": 7,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "transaction",
+      "fail_at": 8,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "transaction",
+      "fail_at": 9,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "transaction",
+      "fail_at": 10,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "transaction",
+      "fail_at": 11,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 1,
+      "raised": true,
+      "files_changed": 0,
+      "unchanged": true,
+      "status_drift_findings": 0,
+      "validation_errors": 0,
+      "consistent": true,
+      "journals_recovered": 0,
+      "restored_by_recovery": true,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 2,
+      "raised": true,
+      "files_changed": 1,
+      "unchanged": false,
+      "status_drift_findings": 1,
+      "validation_errors": 0,
+      "consistent": false,
+      "journals_recovered": 0,
+      "restored_by_recovery": false,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 3,
+      "raised": true,
+      "files_changed": 2,
+      "unchanged": false,
+      "status_drift_findings": 2,
+      "validation_errors": 0,
+      "consistent": false,
+      "journals_recovered": 0,
+      "restored_by_recovery": false,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 4,
+      "raised": true,
+      "files_changed": 3,
+      "unchanged": false,
+      "status_drift_findings": 3,
+      "validation_errors": 0,
+      "consistent": false,
+      "journals_recovered": 0,
+      "restored_by_recovery": false,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 5,
+      "raised": true,
+      "files_changed": 4,
+      "unchanged": false,
+      "status_drift_findings": 4,
+      "validation_errors": 0,
+      "consistent": false,
+      "journals_recovered": 0,
+      "restored_by_recovery": false,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 6,
+      "raised": true,
+      "files_changed": 5,
+      "unchanged": false,
+      "status_drift_findings": 5,
+      "validation_errors": 0,
+      "consistent": false,
+      "journals_recovered": 0,
+      "restored_by_recovery": false,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 7,
+      "raised": true,
+      "files_changed": 6,
+      "unchanged": false,
+      "status_drift_findings": 6,
+      "validation_errors": 0,
+      "consistent": false,
+      "journals_recovered": 0,
+      "restored_by_recovery": false,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 8,
+      "raised": true,
+      "files_changed": 7,
+      "unchanged": false,
+      "status_drift_findings": 7,
+      "validation_errors": 0,
+      "consistent": false,
+      "journals_recovered": 0,
+      "restored_by_recovery": false,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 9,
+      "raised": true,
+      "files_changed": 8,
+      "unchanged": false,
+      "status_drift_findings": 8,
+      "validation_errors": 0,
+      "consistent": false,
+      "journals_recovered": 0,
+      "restored_by_recovery": false,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 10,
+      "raised": true,
+      "files_changed": 9,
+      "unchanged": false,
+      "status_drift_findings": 9,
+      "validation_errors": 0,
+      "consistent": false,
+      "journals_recovered": 0,
+      "restored_by_recovery": false,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    },
+    {
+      "arm": "ablated",
+      "fail_at": 11,
+      "raised": true,
+      "files_changed": 10,
+      "unchanged": false,
+      "status_drift_findings": 10,
+      "validation_errors": 0,
+      "consistent": false,
+      "journals_recovered": 0,
+      "restored_by_recovery": false,
+      "retry": "committed",
+      "final_evidence_status": "superseded",
+      "final_claim_statuses": [
+        "hypothesis"
+      ]
+    }
+  ]
+}
